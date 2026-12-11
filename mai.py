@@ -1,4 +1,4 @@
-salary = 30000
+salary = 40000
 
 bonus = 5000
 
